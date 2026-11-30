@@ -1,0 +1,16 @@
+# Configure the VoyageIQ theme
+[theme]
+base = "dark"
+primaryColor = "#C7A46E"
+backgroundColor = "#101C2B"
+secondaryBackgroundColor = "#1C2D40"
+textColor = "#F5F3EE"
+font = "sans serif"
+
+# Configure application behavior
+[server]
+headless = true
+
+# Disable anonymous usage statistics
+[browser]
+gatherUsageStats = false

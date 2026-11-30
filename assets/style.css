@@ -1,0 +1,337 @@
+/* VoyageIQ color palette */
+:root {
+    --background: #0B1929;
+    --surface: #142B40;
+    --gold: #C7A46E;
+    --text: #F5F3EE;
+    --muted: #9AAEBD;
+    --border: #294054;
+}
+
+/* Consistent application width and padding */
+[data-testid="stMainBlockContainer"] {
+    max-width: 1280px;
+    width: 100%;
+    padding: 3rem 32px 24px;
+    margin: 0 auto;
+    box-sizing: border-box;
+}
+
+/* Streamlit toolbar */
+[data-testid="stHeader"] {
+    background: transparent;
+}
+
+/* Full-width banner */
+[data-testid="stImage"] {
+    width: 100%;
+}
+
+[data-testid="stImage"] img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+}
+
+/* Consistent column spacing */
+[data-testid="stHorizontalBlock"] {
+    gap: 16px;
+}
+
+/* Content cards */
+[data-testid="stVerticalBlockBorderWrapper"] {
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    background: var(--surface);
+    padding: 20px;
+}
+
+/* Section headings */
+.section-heading {
+    margin: 12px 0 20px;
+}
+
+.section-heading h2 {
+    color: var(--text);
+    font-size: 27px;
+    font-weight: 650;
+    letter-spacing: -0.6px;
+    margin: 0 0 6px;
+    padding: 0;
+}
+
+.section-heading p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* Card headings */
+.panel-heading {
+    color: var(--text);
+    font-size: 19px;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.panel-description {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.6;
+    margin-bottom: 12px;
+}
+
+/* Navigation and action buttons */
+[data-testid="stButton"] button,
+[data-testid="stFormSubmitButton"] button {
+    width: 100%;
+    min-height: 46px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: background 0.15s ease;
+}
+
+/* Active navigation and prediction button */
+button[kind="primary"] {
+    background: var(--gold) !important;
+    color: var(--background) !important;
+    border: 1px solid var(--gold) !important;
+}
+
+button[kind="primary"] p {
+    color: var(--background) !important;
+}
+
+button[kind="primary"]:hover {
+    background: #D8B982 !important;
+}
+
+/* Inactive navigation buttons */
+button[kind="secondary"] {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    color: var(--text);
+}
+
+button[kind="secondary"]:hover {
+    border-color: var(--gold);
+    color: var(--gold);
+}
+
+/* Input fields */
+[data-baseweb="select"] > div,
+[data-baseweb="input"] {
+    background: var(--background);
+    border-radius: 8px;
+}
+
+/* Prediction placeholder */
+.result-placeholder {
+    text-align: center;
+    padding: 42px 12px;
+}
+
+.result-symbol {
+    color: var(--gold);
+    font-size: 42px;
+    margin-bottom: 14px;
+}
+
+.result-placeholder h4 {
+    color: var(--text);
+    font-size: 18px;
+    margin: 0 0 10px;
+}
+
+.result-placeholder p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.7;
+    max-width: 280px;
+    margin: 0 auto;
+}
+
+/* Model information */
+.model-information {
+    border-top: 1px solid var(--border);
+    padding-top: 14px;
+    margin-top: 8px;
+}
+
+.model-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 0;
+    font-size: 13px;
+}
+
+.model-label {
+    color: var(--muted);
+}
+
+.model-value {
+    color: var(--text);
+    font-weight: 600;
+}
+
+/* Statistics cards */
+[data-testid="stMetric"] {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 20px;
+}
+
+[data-testid="stMetricValue"] {
+    font-weight: 650;
+}
+
+/* Application footer */
+.app-footer {
+    border-top: 1px solid var(--border);
+    padding-top: 18px;
+    margin-top: 24px;
+}
+
+.footer-main {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-brand {
+    color: var(--gold);
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.footer-credit {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.footer-disclaimer {
+    color: var(--muted);
+    font-size: 11px;
+    text-align: center;
+    line-height: 1.6;
+    margin-top: 14px;
+}
+
+/* Mobile layout */
+@media (max-width: 768px) {
+    [data-testid="stMainBlockContainer"] {
+        padding: 3rem 16px 20px;
+    }
+
+    [data-testid="stVerticalBlockBorderWrapper"] {
+        padding: 16px;
+    }
+
+    .section-heading h2 {
+        font-size: 23px;
+    }
+
+    .footer-main {
+        flex-direction: column;
+        gap: 8px;
+    }
+}
+
+
+/* Reduce unnecessary result panel spacing */
+.result-placeholder {
+    padding: 24px 12px;
+}
+
+/* Maintain readable input placeholders */
+input::placeholder {
+    color: #9AAEBD !important;
+    opacity: 1;
+}
+
+/* Prediction outcome card */
+.prediction-outcome {
+    text-align: center;
+    border-radius: 10px;
+    padding: 20px 16px;
+    margin: 4px 0 18px;
+}
+
+/* Successful survival prediction */
+.prediction-outcome.survived {
+    background: rgba(78, 146, 127, 0.12);
+    border: 1px solid rgba(78, 146, 127, 0.35);
+    color: #72BBA5;
+}
+
+/* Unsuccessful survival prediction */
+.prediction-outcome.not-survived {
+    background: rgba(193, 108, 101, 0.12);
+    border: 1px solid rgba(193, 108, 101, 0.35);
+    color: #D98C85;
+}
+
+/* Prediction outcome typography */
+.outcome-icon {
+    font-size: 30px;
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+.outcome-label {
+    font-size: 12px;
+    opacity: 0.85;
+}
+
+.outcome-title {
+    font-size: 26px;
+    font-weight: 700;
+    margin-top: 4px;
+}
+
+/* Probability visualization */
+.probability-section {
+    margin: 8px 0 12px;
+}
+
+.probability-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    color: var(--muted);
+    margin-bottom: 8px;
+}
+
+.probability-row strong {
+    color: var(--text);
+}
+
+/* Probability bar background */
+.probability-track {
+    width: 100%;
+    height: 8px;
+    background: #294054;
+    border-radius: 6px;
+    overflow: hidden;
+    margin-bottom: 18px;
+}
+
+/* Probability bar colors */
+.probability-fill {
+    height: 100%;
+    border-radius: 6px;
+}
+
+.survival-fill {
+    background: #4E927F;
+}
+
+.non-survival-fill {
+    background: #C16C65;
+}
